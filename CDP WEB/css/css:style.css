@@ -1,0 +1,385 @@
+/* RESET */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+  font-family:Arial, sans-serif;
+  background:#f4f8fb;
+  color:#222;
+  line-height:1.6;
+}
+
+/* CONTAINER */
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* HEADER */
+
+header{
+  background:#032b5b;
+  padding:1rem 0;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  color:white;
+  font-size:1.5rem;
+  font-weight:bold;
+}
+
+.logo i{
+  margin-right:8px;
+}
+
+/* NAV */
+
+nav ul{
+  display:flex;
+  gap:1.5rem;
+  list-style:none;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#ff9800;
+}
+
+/* HERO */
+
+.hero{
+  min-height:90vh;
+  background:linear-gradient(rgba(3,43,91,0.8), rgba(3,43,91,0.8)),
+  url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  color:white;
+  text-align:center;
+}
+
+.hero-content{
+  width:100%;
+}
+
+.hero h1{
+  font-size:4rem;
+  margin-bottom:1rem;
+}
+
+.hero p{
+  font-size:1.3rem;
+  margin-bottom:2rem;
+}
+
+/* BUTTONS */
+
+.btn{
+  display:inline-block;
+  padding:14px 30px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.btn-primary{
+  background:#ff9800;
+  color:white;
+}
+
+.btn-primary:hover{
+  transform:translateY(-3px);
+}
+
+.btn-secondary{
+  background:white;
+  color:#032b5b;
+  margin-left:1rem;
+}
+
+/* SECTIONS */
+
+section{
+  padding:5rem 0;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:3rem;
+}
+
+.section-title h2{
+  font-size:2.5rem;
+  color:#032b5b;
+  margin-bottom:1rem;
+}
+
+/* ABOUT */
+
+.about-grid,
+.value-grid,
+.stats-grid,
+.courses-grid,
+.history-grid,
+.mission-grid,
+.contact-grid,
+.buttons-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:2rem;
+}
+
+/* CARDS */
+
+.about-card,
+.value-card,
+.stat-card,
+.course-card,
+.history-card,
+.mission-card,
+.contact-card{
+  background:white;
+  padding:2rem;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.about-card:hover,
+.value-card:hover,
+.stat-card:hover,
+.course-card:hover,
+.history-card:hover,
+.mission-card:hover,
+.contact-card:hover{
+  transform:translateY(-5px);
+}
+
+/* ICONS */
+
+.about-card i,
+.value-card i,
+.stat-card i,
+.history-icon i,
+.mission-card i,
+.contact-card i,
+.course-icon i{
+  font-size:2.5rem;
+  color:#ff9800;
+  margin-bottom:1rem;
+}
+
+/* PAGE TITLE */
+
+.page-title{
+  background:#032b5b;
+  color:white;
+  text-align:center;
+  padding:6rem 0;
+}
+
+.page-title h1{
+  font-size:3rem;
+  margin-bottom:1rem;
+}
+
+/* COURSES */
+
+.category-title{
+  font-size:2rem;
+  margin-bottom:2rem;
+  color:#032b5b;
+}
+
+.course-card h3{
+  margin:1rem 0;
+}
+
+.course-card ul{
+  margin:1rem 0;
+  padding-left:1rem;
+}
+
+.course-card li{
+  margin-bottom:0.5rem;
+}
+
+/* CTA */
+
+.cta-section{
+  background:#032b5b;
+  color:white;
+  text-align:center;
+}
+
+.cta-content h2{
+  font-size:3rem;
+  margin-bottom:1rem;
+}
+
+/* FOOTER */
+
+footer{
+  background:#021d3d;
+  color:white;
+  padding:2rem 0;
+}
+
+.footer-content{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.footer-socials{
+  display:flex;
+  gap:1rem;
+}
+
+.footer-socials a{
+  color:white;
+  font-size:1.3rem;
+  transition:0.3s;
+}
+
+.footer-socials a:hover{
+  color:#ff9800;
+}
+
+/* FLOATING BUTTONS */
+
+.floating-btn{
+  position:fixed;
+  right:20px;
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  font-size:1.5rem;
+  text-decoration:none;
+  box-shadow:0 5px 20px rgba(0,0,0,0.2);
+  transition:0.3s;
+  z-index:999;
+}
+
+.floating-btn:hover{
+  transform:scale(1.1);
+}
+
+.whatsapp-float{
+  background:#25D366;
+  bottom:20px;
+}
+
+.facebook-float{
+  background:#1877F2;
+  bottom:95px;
+}
+
+.instagram-float{
+  background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4);
+  bottom:170px;
+}
+
+.tiktok-float{
+  background:black;
+  bottom:245px;
+}
+
+/* CONTACT BUTTONS */
+
+.social-btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:15px;
+  border-radius:15px;
+  text-decoration:none;
+  color:white;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.social-btn:hover{
+  transform:translateY(-5px);
+}
+
+.whatsapp-btn{
+  background:#25D366;
+}
+
+.facebook-btn{
+  background:#1877F2;
+}
+
+.instagram-btn{
+  background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4);
+}
+
+.tiktok-btn{
+  background:black;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:1rem;
+  }
+
+  nav ul{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero h1{
+    font-size:2.5rem;
+  }
+
+  .hero p{
+    font-size:1rem;
+  }
+
+  .btn-secondary{
+    margin-left:0;
+    margin-top:1rem;
+  }
+
+  .footer-content{
+    flex-direction:column;
+    gap:1rem;
+  }
+
+}
